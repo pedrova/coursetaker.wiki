@@ -1,0 +1,19 @@
+Welcome to the coursetaker wiki!
+
+Notes from the follow-up meeting 26.02
+
+Next steps:
+Maintenance:
+- remove test data
+App Behaviour:
+- load 1 module at a time to speed up the load time. Critical with low bandwidth
+Content
+- resize images
+- add enlarge image option (pop up)
+Quiz
+- have 2 buttons ("Check" & "Submit")
+-- Allow 3 checks. Each check should allow the user to see what is right and what is wrong
+-- Result & Feedbacks on answers to be displayed after the user clicked the submit button
+
+Steps to come:
+- multiple users login at the same time. How to handle?
